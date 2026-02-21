@@ -1,0 +1,46 @@
+*{
+    box-sizing: border-box;
+}
+
+
+.container{
+    display: grid;
+    grid-template-columns: 200px 1fr 200px;
+    grid-template-rows: auto 1fr 1fr ;
+    height: 100vh;
+    gap: 10px;
+   display: grid;
+}
+
+
+.item{
+    padding: 15px;
+    background-color: gray;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+}
+
+.heder{
+    grid-column: 1 / 4;
+}
+
+.sidebar1{
+    grid-row: 2 / 3;
+}
+
+.footer{
+    grid-column: 1 / 4;
+}
+
+.sidebar2{
+    grid-row: 3 / 4;
+}
+
+.content{
+    grid-row: 2 / 4;
+}
+
+.sidebar3{
+    grid-row: 2 / 4;
+}
